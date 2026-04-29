@@ -1,0 +1,6 @@
+Let's Shop
+[ 'ADIDAS ORIGINAL', 'ZARA COAT 3', 'iphone 13 pro' ]
+3
+3
+ | 69ed671df86ba51a65873c18 | 
+ order summary 

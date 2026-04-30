@@ -9,7 +9,7 @@ test('@web Browser playwright testcase', async ({page})=>
     const signin = page.locator('#signInBtn');
     const cardtitles = page.locator(".card-title a");
     await page.goto("https://www.rahulshettyacademy.com/loginpagePractise");
-    console.log(await page.title());
+    //console.log(await page.title());
     await page.locator('#username').fill("Yamini");
     await page.locator('#password').fill("Bharadwaj");
     await page.locator('#signInBtn').click();
